@@ -5,7 +5,7 @@
   "description": "Core XYS functionality, settings, keybindings and commands.  - intended to be used in tandem with XYIAN Extension Pack (and xyian-snippets) ",
   "version": "1.1.0",
   "engines": {
-    "vscode": "^1.85.0"
+    "vscode": "^1.95.0"
   },
   "repository": {
     "url": "https://github.com/XYIANSoftware/XYIAN_settings"
@@ -36,21 +36,21 @@
     "compile-tests": "tsc -p . --outDir out",
     "watch-tests": "tsc -p . -w --outDir out",
     "pretest": "npm run compile-tests && npm run compile && npm run lint",
-    "lint": "eslint src --ext ts",
+    "lint": "eslint src",
     "test": "vscode-test"
   },
   "devDependencies": {
-    "@types/vscode": "^1.85.0",
+    "@eslint/js": "^10.0.1",
     "@types/mocha": "^10.0.6",
-    "@types/node": "18.x",
-    "@typescript-eslint/eslint-plugin": "^6.13.1",
-    "@typescript-eslint/parser": "^6.13.1",
-    "eslint": "^8.54.0",
-    "typescript": "^5.3.2",
+    "@types/node": "^22.20.8",
+    "@types/vscode": "~1.95.0",
+    "@vscode/test-cli": "^0.0.16",
+    "@vscode/test-electron": "^3.1.0",
+    "eslint": "^10.17.0",
     "ts-loader": "^9.5.1",
+    "typescript": "~6.0",
+    "typescript-eslint": "^8.76.0",
     "webpack": "^5.89.0",
-    "webpack-cli": "^5.1.4",
-    "@vscode/test-cli": "^0.0.4",
-    "@vscode/test-electron": "^2.3.8"
+    "webpack-cli": "^7.3.3"
   }
 }
