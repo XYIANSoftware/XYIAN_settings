@@ -1,57 +1,71 @@
 <p align="center">
-  <a href=https://www.yamahamotorsports.com>
-    <img src='https://github.com/XYIANSoftware/images/blob/main/XYIAN_BANNER.png?raw=true' alt='XYIAN Software Banner'/>
+  <a href="https://github.com/XYIANSoftware">
+    <img src="https://github.com/XYIANSoftware/images/blob/main/XYIAN_BANNER.png?raw=true" alt="XYIAN Software Banner"/>
   </a>
 </p>
 
+[![Marketplace version](https://img.shields.io/visual-studio-marketplace/v/XYIAN.core-settings-xys?style=flat-square&label=marketplace)](https://marketplace.visualstudio.com/items?itemName=XYIAN.core-settings-xys)
+[![Installs](https://img.shields.io/visual-studio-marketplace/i/XYIAN.core-settings-xys?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=XYIAN.core-settings-xys)
+![Commands](https://img.shields.io/badge/Custom_Commands-1-red.svg?style=flat-square)
+[![Yamaha team extensions](https://img.shields.io/badge/Yamaha_team_extensions-2023--24-lightgrey.svg?style=flat-square)](#history)
 
-[![All Contributors](https://img.shields.io/badge/all_contributors-1-blue.svg?style=flat-square)](https://marketplace.visualstudio.com/items?itemName=YAMAHA.yds-core#:~:text=Motor%20Corperation%20USA-,Contributors,-%E2%9C%A8) ![Commands](https://img.shields.io/badge/Custom_Commands-1-red.svg?style=flat-square)
+# XYS Core Settings for VS Code
 
-# XYS CORE for VSC
+Core settings, theming and commands from XYIAN Software, published on the Marketplace as
+[`XYIAN.core-settings-xys`](https://marketplace.visualstudio.com/items?itemName=XYIAN.core-settings-xys)
+(display name "Visual Studio Settings from XYIAN Software").
 
-Pre-built settings and slight theming for visual studio code. 
+## Install
 
+From the command line:
 
+```bash
+code --install-extension XYIAN.core-settings-xys
+```
 
-## Introduction
+or search for **XYIAN.core-settings-xys** in the Extensions view (`Ctrl/Cmd+Shift+X`). Requires VS Code 1.85 or newer.
 
-Welcome to XYS Core Settings. To get the full use out of this extension, you should also use [XYS Extension Pack](https://marketplace.visualstudio.com/items?itemName=XYIAN.react-essential-extension-pack-xys)
+## What it contributes
 
-## For more information
+| Kind | Contribution |
+| --- | --- |
+| Command | `yds-core.helloWorld` ("Hello World"): shows a confirmation message that the extension is active |
+| Settings | None applied automatically (see below) |
+| Snippets | None. `src/snippets/main.code-snippets` is an empty placeholder and is not packaged |
+| Keybindings | None |
 
-You may ask questions or create issues using the link below.
-- [Extension Pack Repository](https://github.com/XYIAN/yamaha-extensionPack)
+The extension does not currently write to your settings on install. The repository keeps the
+author's reference configuration in [`src/settings/settings.json`](src/settings/settings.json),
+which you can copy into your own `settings.json` by hand. It covers:
 
-**Happy Holidays Everyone!**
+- **Formatting:** Prettier as default formatter, format on save and paste, JSX single quotes
+- **Git:** autofetch, repository auto-detection, force-push confirmation (`git.allowForcePush: false`)
+- **Appearance:** GitHub Dark colour theme, Material Icon Theme, bracket-pair colourisation, custom `workbench.colorCustomizations`
+- **Extension settings:** Indent Rainbow colours, Better Comments tags, JSDoc Generator placeholder, Auto Rename Tag
 
-### Note to open source users
+Several of those settings only do something if the matching extension is installed, which is what the
+companion pack below is for.
 
-Many of the advanced features in this extension are very specific to XYS custom components and may not be useful for other typescript projects without the required dependencies. 
+## Companion extension pack
 
-#### Privacy
+Install the [XYIAN Toolkit extension pack](https://marketplace.visualstudio.com/items?itemName=XYIAN.react-essential-extension-pack-xys)
+(`XYIAN.react-essential-extension-pack-xys`, source in [XYIANSoftware/XYIAN_toolkit](https://github.com/XYIANSoftware/XYIAN_toolkit))
+to get the extensions the reference settings assume.
 
-All images and branding belong to XYIAN Software
+## Questions and issues
+
+Open an issue at [XYIANSoftware/XYIAN_settings](https://github.com/XYIANSoftware/XYIAN_settings/issues).
+
+## History
+
+This extension began as part of a set of team extensions (2023-24) and is now maintained by XYIAN Software.
 
 ## Contributors
 
-<!-- ALL-CONTRIBUTORS-LIST:START - Do not remove or modify this section -->
-<!-- prettier-ignore-start -->
-<!-- markdownlint-disable -->
 <table>
   <tr>
-    <td align="center"><a href=https://www.linkedin.com/in/kxdilbeck/><img src=https://github.com/XYIANSoftware/images/blob/main/kxd_logos/KXD-Logo2.png?raw=true width="200px;" alt="Logo"/><br /><sub><b>Kyle Dilbeck</b></sub></a><br /><a href=https://github.com/XYIAN/yamaha-extensionPack/issues title="Developer"></a></td>
-   
-    
+    <td align="center"><a href="https://www.linkedin.com/in/kxdilbeck/"><img src="https://github.com/XYIANSoftware/images/blob/main/kxd_logos/KXD-Logo2.png?raw=true" width="200" alt="Logo"/><br /><sub><b>Kyle Dilbeck</b></sub></a></td>
+  </tr>
 </table>
-<!-- markdownlint-enable -->
-<!-- prettier-ignore-end -->
-<!-- ALL-CONTRIBUTORS-LIST:END -->
 
-## Thank you!
-
-<p align="center">
-  <a href=https://www.yamahamotorsports.com>
-    <img src='https://github.com/XYIANSoftware/images/blob/main/XYIAN_BANNER.png?raw=true' alt='XYIAN Software Banner'/>
-  </a>
-</p>
-
+All images and branding belong to XYIAN Software.
